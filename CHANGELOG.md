@@ -4,6 +4,7 @@
 
 - added
 - changed
+  - Update dependencies
 - removed
 - fixed
 
